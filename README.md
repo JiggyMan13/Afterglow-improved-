@@ -6,8 +6,6 @@ Leave it running as a calm ambient backdrop, or go fullscreen for a full light s
 
 ![Afterglow preview](preview.png)
 
-> ⚠️ **Unofficial.** Afterglow runs through [Spicetify](https://spicetify.app), which modifies the Spotify desktop app and may be against Spotify's Terms of Service. Desktop only. A Spotify update can occasionally break it until Spicetify catches up. Use at your own risk.
-
 ## Features
 
 - **Waves:** animated rings (wave, spikes, dotted or dashed), a spectrum (bars, rounded bars, dots or a smooth line), or both. You can adjust the spectrum's length, bar count, height, gap and position.
