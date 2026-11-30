@@ -56,3 +56,4 @@ Then delete the `CustomApps/afterglow` folder.
 ## Notes
 
 Afterglow uses Spotify's audio analysis for each track. When a track has no analysis, it switches to a gentle ambient mode and shows a small label in the corner.
+Lastly, YES ITS ALL CLAUDEEEE
